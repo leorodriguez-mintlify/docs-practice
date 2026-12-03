@@ -16,6 +16,14 @@
           "index",
           "quickstart"
         ]
+      },
+      {
+        "group": "Race strategy",
+        "pages": [
+          "strategy/qualifying",
+          "strategy/wet-races",
+          "strategy/team-orders"
+        ]
       }
     ],
     "global": {
