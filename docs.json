@@ -20,9 +20,6 @@
       {
         "group": "Race strategy",
         "pages": [
-          "strategy/tyres",
-          "strategy/pit-stops",
-          "strategy/safety-cars",
           "strategy/qualifying",
           "strategy/wet-races",
           "strategy/team-orders"
