@@ -24,6 +24,12 @@
           "strategy/wet-races",
           "strategy/team-orders"
         ]
+      },
+      {
+        "group": "2026 season",
+        "pages": [
+          "season-2026/driver-lineups"
+        ]
       }
     ],
     "global": {
